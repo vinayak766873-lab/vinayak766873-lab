@@ -87,8 +87,8 @@ Here are some areas I am interested in exploring:
 I'm always interested in connecting with developers, learning new things, and exploring opportunities.
 
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/)
-- 🐙 GitHub: [Visit my GitHub](https://github.com/YOUR_GITHUB_USERNAME)
-- 📧 Email: your-email@example.com
+- 🐙 GitHub: [Visit my GitHub](https://github.com/vinayak766873-lab)
+- 📧 Email: your-vinayak766873@gmail.com
 
 ---
 
